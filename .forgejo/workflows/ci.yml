@@ -30,7 +30,7 @@ jobs:
     # needs nothing from the box.
     runs-on: docker
     container:
-      image: docker.io/library/ruby:4.0
+      image: docker.io/library/ruby:4.1.0-preview2
     steps:
       - name: Check out
         uses: https://git.samhuri.net/sjs/actions/checkout@v1
